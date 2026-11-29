@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "history": {
     "138040": [
       {
@@ -57961,6 +57961,14 @@
         "flt_rt": 1.2182,
         "volume": 0,
         "market_cap": 768738890000
+      },
+      {
+        "stock_code": "V",
+        "base_date": "2026-11-29",
+        "close_price": 429.56,
+        "flt_rt": 1.2182,
+        "volume": 0,
+        "market_cap": 768738890000
       }
     ],
     "JPM": [
@@ -59159,6 +59167,14 @@
       {
         "stock_code": "JPM",
         "base_date": "2026-11-28",
+        "close_price": 322.96,
+        "flt_rt": 1.9638,
+        "volume": 0,
+        "market_cap": 857655656154
+      },
+      {
+        "stock_code": "JPM",
+        "base_date": "2026-11-29",
         "close_price": 322.96,
         "flt_rt": 1.9638,
         "volume": 0,
@@ -60365,6 +60381,14 @@
         "flt_rt": 3.1268,
         "volume": 0,
         "market_cap": 1607773411920
+      },
+      {
+        "stock_code": "META",
+        "base_date": "2026-11-29",
+        "close_price": 628.96,
+        "flt_rt": 3.1268,
+        "volume": 0,
+        "market_cap": 1607773411920
       }
     ],
     "TSLA": [
@@ -61563,6 +61587,14 @@
       {
         "stock_code": "TSLA",
         "base_date": "2026-11-28",
+        "close_price": 400,
+        "flt_rt": 5.2244,
+        "volume": 0,
+        "market_cap": 1501178406279
+      },
+      {
+        "stock_code": "TSLA",
+        "base_date": "2026-11-29",
         "close_price": 400,
         "flt_rt": 5.2244,
         "volume": 0,
@@ -62769,6 +62801,14 @@
         "flt_rt": 3.8157,
         "volume": 0,
         "market_cap": 1490995485003
+      },
+      {
+        "stock_code": "AVGO",
+        "base_date": "2026-11-29",
+        "close_price": 312.34,
+        "flt_rt": 3.8157,
+        "volume": 0,
+        "market_cap": 1490995485003
       }
     ],
     "AMZN": [
@@ -63967,6 +64007,14 @@
       {
         "stock_code": "AMZN",
         "base_date": "2026-11-28",
+        "close_price": 254.12,
+        "flt_rt": 3.9643,
+        "volume": 0,
+        "market_cap": 2747834468794
+      },
+      {
+        "stock_code": "AMZN",
+        "base_date": "2026-11-29",
         "close_price": 254.12,
         "flt_rt": 3.9643,
         "volume": 0,
@@ -65173,6 +65221,14 @@
         "flt_rt": 0.596,
         "volume": 0,
         "market_cap": 3659999823751
+      },
+      {
+        "stock_code": "MSFT",
+        "base_date": "2026-11-29",
+        "close_price": 492.85,
+        "flt_rt": 0.596,
+        "volume": 0,
+        "market_cap": 3659999823751
       }
     ],
     "AAPL": [
@@ -66371,6 +66427,14 @@
       {
         "stock_code": "AAPL",
         "base_date": "2026-11-28",
+        "close_price": 358.54,
+        "flt_rt": 0.8324,
+        "volume": 0,
+        "market_cap": 5210368208670
+      },
+      {
+        "stock_code": "AAPL",
+        "base_date": "2026-11-29",
         "close_price": 358.54,
         "flt_rt": 0.8324,
         "volume": 0,
@@ -67577,6 +67641,14 @@
         "flt_rt": 0.6811,
         "volume": 0,
         "market_cap": 3380358240000
+      },
+      {
+        "stock_code": "GOOGL",
+        "base_date": "2026-11-29",
+        "close_price": 274.96,
+        "flt_rt": 0.6811,
+        "volume": 0,
+        "market_cap": 3380358240000
       }
     ],
     "NVDA": [
@@ -68775,6 +68847,14 @@
       {
         "stock_code": "NVDA",
         "base_date": "2026-11-28",
+        "close_price": 150.49,
+        "flt_rt": 0.7971,
+        "volume": 0,
+        "market_cap": 3626809074133
+      },
+      {
+        "stock_code": "NVDA",
+        "base_date": "2026-11-29",
         "close_price": 150.49,
         "flt_rt": 0.7971,
         "volume": 0,
