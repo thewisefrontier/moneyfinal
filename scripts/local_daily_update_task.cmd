@@ -1,5 +1,5 @@
 @echo off
-rem 작업 스케줄러용: 창·pause 없이 로컬 공공데이터 갱신을 돌리고 로그를 data\kr_fin_cache\local_daily_update.log 에 남긴다.
+rem For Task Scheduler: runs the local public-data update with no window/pause, logging to data\kr_fin_cache\local_daily_update.log
 cd /d "%~dp0.."
 set PYTHONIOENCODING=utf-8
 if not exist data\kr_fin_cache mkdir data\kr_fin_cache
