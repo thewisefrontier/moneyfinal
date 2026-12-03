@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "history": {
     "088980": [
       {
@@ -888,6 +888,14 @@
         "close_price": 9680,
         "flt_rt": -0.41,
         "volume": 408070,
+        "market_cap": 4612018792590
+      },
+      {
+        "stock_code": "088980",
+        "base_date": "2026-12-03",
+        "close_price": 9650,
+        "flt_rt": -0.31,
+        "volume": 598660,
         "market_cap": 4612018792590
       }
     ],
@@ -1851,6 +1859,14 @@
         "flt_rt": 2.46,
         "volume": 150379,
         "market_cap": 21771880217300
+      },
+      {
+        "stock_code": "138040",
+        "base_date": "2026-12-02",
+        "close_price": 135900,
+        "flt_rt": 1.95,
+        "volume": 156721,
+        "market_cap": 21771880217300
       }
     ],
     "011200": [
@@ -2812,6 +2828,14 @@
         "close_price": 22950,
         "flt_rt": 0.66,
         "volume": 793658,
+        "market_cap": 21505825716000
+      },
+      {
+        "stock_code": "011200",
+        "base_date": "2026-12-02",
+        "close_price": 23300,
+        "flt_rt": 1.53,
+        "volume": 901986,
         "market_cap": 21505825716000
       }
     ],
@@ -3775,6 +3799,14 @@
         "flt_rt": 0.32,
         "volume": 1552187,
         "market_cap": 22985950665600
+      },
+      {
+        "stock_code": "316140",
+        "base_date": "2026-12-02",
+        "close_price": 31500,
+        "flt_rt": 0.64,
+        "volume": 1135068,
+        "market_cap": 22985950665600
       }
     ],
     "000810": [
@@ -4736,6 +4768,14 @@
         "close_price": 566000,
         "flt_rt": 1.98,
         "volume": 81955,
+        "market_cap": 24779347515000
+      },
+      {
+        "stock_code": "000810",
+        "base_date": "2026-12-02",
+        "close_price": 570000,
+        "flt_rt": 0.71,
+        "volume": 118330,
         "market_cap": 24779347515000
       }
     ],
@@ -5699,6 +5739,14 @@
         "flt_rt": 2.11,
         "volume": 1081943,
         "market_cap": 31913386594400
+      },
+      {
+        "stock_code": "086790",
+        "base_date": "2026-12-02",
+        "close_price": 120800,
+        "flt_rt": -0.25,
+        "volume": 453519,
+        "market_cap": 31913386594400
       }
     ],
     "005490": [
@@ -6660,6 +6708,14 @@
         "close_price": 261000,
         "flt_rt": 0.58,
         "volume": 252086,
+        "market_cap": 20563176256500
+      },
+      {
+        "stock_code": "005490",
+        "base_date": "2026-12-02",
+        "close_price": 259000,
+        "flt_rt": -0.77,
+        "volume": 185527,
         "market_cap": 20563176256500
       }
     ],
@@ -7623,6 +7679,14 @@
         "flt_rt": 7.37,
         "volume": 1088792,
         "market_cap": 19740000000000
+      },
+      {
+        "stock_code": "010120",
+        "base_date": "2026-12-02",
+        "close_price": 151700,
+        "flt_rt": 7.36,
+        "volume": 1246604,
+        "market_cap": 19740000000000
       }
     ],
     "068270": [
@@ -8584,6 +8648,14 @@
         "close_price": 222500,
         "flt_rt": 0.45,
         "volume": 542695,
+        "market_cap": 51416615363500
+      },
+      {
+        "stock_code": "068270",
+        "base_date": "2026-12-02",
+        "close_price": 222500,
+        "flt_rt": 0,
+        "volume": 554745,
         "market_cap": 51416615363500
       }
     ],
@@ -9547,6 +9619,14 @@
         "flt_rt": 0.24,
         "volume": 452970,
         "market_cap": 26056073551800
+      },
+      {
+        "stock_code": "035420",
+        "base_date": "2026-12-02",
+        "close_price": 166200,
+        "flt_rt": 0.97,
+        "volume": 527783,
+        "market_cap": 26056073551800
       }
     ],
     "055550": [
@@ -10508,6 +10588,14 @@
         "close_price": 87500,
         "flt_rt": 2.46,
         "volume": 930029,
+        "market_cap": 39532661144200
+      },
+      {
+        "stock_code": "055550",
+        "base_date": "2026-12-02",
+        "close_price": 87500,
+        "flt_rt": 0,
+        "volume": 607283,
         "market_cap": 39532661144200
       }
     ],
@@ -11471,6 +11559,14 @@
         "flt_rt": 4.17,
         "volume": 206083,
         "market_cap": 38208924481000
+      },
+      {
+        "stock_code": "034730",
+        "base_date": "2026-12-02",
+        "close_price": 554000,
+        "flt_rt": 0.91,
+        "volume": 209369,
+        "market_cap": 38208924481000
       }
     ],
     "006400": [
@@ -12432,6 +12528,14 @@
         "close_price": 474500,
         "flt_rt": 0.85,
         "volume": 542169,
+        "market_cap": 37915491865000
+      },
+      {
+        "stock_code": "006400",
+        "base_date": "2026-12-02",
+        "close_price": 464500,
+        "flt_rt": -2.11,
+        "volume": 477343,
         "market_cap": 37915491865000
       }
     ],
@@ -13395,6 +13499,14 @@
         "flt_rt": 3.23,
         "volume": 932915,
         "market_cap": 51571596523600
+      },
+      {
+        "stock_code": "105560",
+        "base_date": "2026-12-02",
+        "close_price": 148300,
+        "flt_rt": -1.2,
+        "volume": 676114,
+        "market_cap": 51571596523600
       }
     ],
     "012450": [
@@ -14356,6 +14468,14 @@
         "close_price": 689000,
         "flt_rt": 1.47,
         "volume": 146591,
+        "market_cap": 35011549279000
+      },
+      {
+        "stock_code": "012450",
+        "base_date": "2026-12-02",
+        "close_price": 695000,
+        "flt_rt": 0.87,
+        "volume": 117807,
         "market_cap": 35011549279000
       }
     ],
@@ -15319,6 +15439,14 @@
         "flt_rt": -1.17,
         "volume": 549776,
         "market_cap": 25165676571000
+      },
+      {
+        "stock_code": "066570",
+        "base_date": "2026-12-02",
+        "close_price": 151700,
+        "flt_rt": -0.65,
+        "volume": 578823,
+        "market_cap": 25165676571000
       }
     ],
     "207940": [
@@ -16280,6 +16408,14 @@
         "close_price": 1300000,
         "flt_rt": -2.99,
         "volume": 94697,
+        "market_cap": 65071674340000
+      },
+      {
+        "stock_code": "207940",
+        "base_date": "2026-12-02",
+        "close_price": 1305000,
+        "flt_rt": 0.38,
+        "volume": 59324,
         "market_cap": 65071674340000
       }
     ],
@@ -17243,6 +17379,14 @@
         "flt_rt": -0.3,
         "volume": 880626,
         "market_cap": 38650886802000
+      },
+      {
+        "stock_code": "000270",
+        "base_date": "2026-12-02",
+        "close_price": 98200,
+        "flt_rt": -0.51,
+        "volume": 1077972,
+        "market_cap": 38650886802000
       }
     ],
     "034020": [
@@ -18204,6 +18348,14 @@
         "close_price": 48500,
         "flt_rt": 3.63,
         "volume": 2868556,
+        "market_cap": 29978261632800
+      },
+      {
+        "stock_code": "034020",
+        "base_date": "2026-12-02",
+        "close_price": 48700,
+        "flt_rt": 0.41,
+        "volume": 2406223,
         "market_cap": 29978261632800
       }
     ],
@@ -19167,6 +19319,14 @@
         "flt_rt": -3.92,
         "volume": 331278,
         "market_cap": 32065948845000
+      },
+      {
+        "stock_code": "012330",
+        "base_date": "2026-12-02",
+        "close_price": 336000,
+        "flt_rt": -2.04,
+        "volume": 218273,
+        "market_cap": 32065948845000
       }
     ],
     "329180": [
@@ -20128,6 +20288,14 @@
         "close_price": 259500,
         "flt_rt": 1.17,
         "volume": 225219,
+        "market_cap": 26922554212500
+      },
+      {
+        "stock_code": "329180",
+        "base_date": "2026-12-02",
+        "close_price": 261500,
+        "flt_rt": 0.77,
+        "volume": 224283,
         "market_cap": 26922554212500
       }
     ],
@@ -21091,6 +21259,14 @@
         "flt_rt": 2.9,
         "volume": 313562,
         "market_cap": 44758252356000
+      },
+      {
+        "stock_code": "028260",
+        "base_date": "2026-12-02",
+        "close_price": 289500,
+        "flt_rt": 1.94,
+        "volume": 307299,
+        "market_cap": 44758252356000
       }
     ],
     "032830": [
@@ -22052,6 +22228,14 @@
         "close_price": 274500,
         "flt_rt": 4.97,
         "volume": 332844,
+        "market_cap": 52300000000000
+      },
+      {
+        "stock_code": "032830",
+        "base_date": "2026-12-02",
+        "close_price": 280000,
+        "flt_rt": 2,
+        "volume": 347380,
         "market_cap": 52300000000000
       }
     ],
@@ -23015,6 +23199,14 @@
         "flt_rt": 0.47,
         "volume": 221507,
         "market_cap": 75114000000000
+      },
+      {
+        "stock_code": "373220",
+        "base_date": "2026-12-02",
+        "close_price": 319500,
+        "flt_rt": -0.93,
+        "volume": 253989,
+        "market_cap": 75114000000000
       }
     ],
     "009150": [
@@ -23976,6 +24168,14 @@
         "close_price": 941000,
         "flt_rt": 2.84,
         "volume": 1086767,
+        "market_cap": 68344731840000
+      },
+      {
+        "stock_code": "009150",
+        "base_date": "2026-12-02",
+        "close_price": 995000,
+        "flt_rt": 5.74,
+        "volume": 1036537,
         "market_cap": 68344731840000
       }
     ],
@@ -24939,6 +25139,14 @@
         "flt_rt": -0.71,
         "volume": 492724,
         "market_cap": 57377550744000
+      },
+      {
+        "stock_code": "005380",
+        "base_date": "2026-12-02",
+        "close_price": 273500,
+        "flt_rt": -2.32,
+        "volume": 577083,
+        "market_cap": 57377550744000
       }
     ],
     "402340": [
@@ -25900,6 +26108,14 @@
         "close_price": 805000,
         "flt_rt": 4.55,
         "volume": 659013,
+        "market_cap": 101581478460000
+      },
+      {
+        "stock_code": "402340",
+        "base_date": "2026-12-02",
+        "close_price": 836000,
+        "flt_rt": 3.85,
+        "volume": 745805,
         "market_cap": 101581478460000
       }
     ],
@@ -26863,6 +27079,14 @@
         "flt_rt": 1.28,
         "volume": 3600029,
         "market_cap": 125089670547700
+      },
+      {
+        "stock_code": "005935",
+        "base_date": "2026-12-02",
+        "close_price": 158800,
+        "flt_rt": 0.57,
+        "volume": 3232718,
+        "market_cap": 125089670547700
       }
     ],
     "000660": [
@@ -27824,6 +28048,14 @@
         "close_price": 1260000,
         "flt_rt": 1.86,
         "volume": 5099314,
+        "market_cap": 874310478041000
+      },
+      {
+        "stock_code": "000660",
+        "base_date": "2026-12-02",
+        "close_price": 1291000,
+        "flt_rt": 2.46,
+        "volume": 3753826,
         "market_cap": 874310478041000
       }
     ],
@@ -28787,6 +29019,14 @@
         "flt_rt": 0.78,
         "volume": 17916945,
         "market_cap": 1120731609153600
+      },
+      {
+        "stock_code": "005930",
+        "base_date": "2026-12-02",
+        "close_price": 195500,
+        "flt_rt": 1.19,
+        "volume": 16838236,
+        "market_cap": 1120731609153600
       }
     ],
     "437730": [
@@ -29748,6 +29988,14 @@
         "close_price": 68100,
         "flt_rt": -1.02,
         "volume": 803767,
+        "market_cap": 2224220408000
+      },
+      {
+        "stock_code": "437730",
+        "base_date": "2026-12-02",
+        "close_price": 67400,
+        "flt_rt": -1.03,
+        "volume": 843093,
         "market_cap": 2224220408000
       }
     ],
@@ -30711,6 +30959,14 @@
         "flt_rt": -7.07,
         "volume": 269406,
         "market_cap": 2365021477000
+      },
+      {
+        "stock_code": "041510",
+        "base_date": "2026-12-02",
+        "close_price": 98400,
+        "flt_rt": 2.5,
+        "volume": 164725,
+        "market_cap": 2365021477000
       }
     ],
     "030530": [
@@ -31672,6 +31928,14 @@
         "close_price": 33350,
         "flt_rt": 0.91,
         "volume": 5191258,
+        "market_cap": 2552715272050
+      },
+      {
+        "stock_code": "030530",
+        "base_date": "2026-12-02",
+        "close_price": 30750,
+        "flt_rt": -7.8,
+        "volume": 4906312,
         "market_cap": 2552715272050
       }
     ],
@@ -32635,6 +32899,14 @@
         "flt_rt": -0.07,
         "volume": 243632,
         "market_cap": 3199859418000
+      },
+      {
+        "stock_code": "031980",
+        "base_date": "2026-12-02",
+        "close_price": 149500,
+        "flt_rt": 0.81,
+        "volume": 151782,
+        "market_cap": 3199859418000
       }
     ],
     "319660": [
@@ -33596,6 +33868,14 @@
         "close_price": 87600,
         "flt_rt": 0.11,
         "volume": 234085,
+        "market_cap": 2534587475000
+      },
+      {
+        "stock_code": "319660",
+        "base_date": "2026-12-02",
+        "close_price": 91000,
+        "flt_rt": 3.88,
+        "volume": 227934,
         "market_cap": 2534587475000
       }
     ],
@@ -34559,6 +34839,14 @@
         "flt_rt": 1.93,
         "volume": 581317,
         "market_cap": 2180034488000
+      },
+      {
+        "stock_code": "058610",
+        "base_date": "2026-12-02",
+        "close_price": 98000,
+        "flt_rt": -2.2,
+        "volume": 299376,
+        "market_cap": 2180034488000
       }
     ],
     "145020": [
@@ -35520,6 +35808,14 @@
         "close_price": 205500,
         "flt_rt": -1.44,
         "volume": 41465,
+        "market_cap": 2546863570500
+      },
+      {
+        "stock_code": "145020",
+        "base_date": "2026-12-02",
+        "close_price": 206000,
+        "flt_rt": 0.24,
+        "volume": 29519,
         "market_cap": 2546863570500
       }
     ],
@@ -36483,6 +36779,14 @@
         "flt_rt": -3.78,
         "volume": 133869,
         "market_cap": 2883127320000
+      },
+      {
+        "stock_code": "214450",
+        "base_date": "2026-12-02",
+        "close_price": 269000,
+        "flt_rt": 0.75,
+        "volume": 69072,
+        "market_cap": 2883127320000
       }
     ],
     "010170": [
@@ -37444,6 +37748,14 @@
         "close_price": 14150,
         "flt_rt": -2.08,
         "volume": 2817973,
+        "market_cap": 2246767787000
+      },
+      {
+        "stock_code": "010170",
+        "base_date": "2026-12-02",
+        "close_price": 13690,
+        "flt_rt": -3.25,
+        "volume": 3835466,
         "market_cap": 2246767787000
       }
     ],
@@ -38407,6 +38719,14 @@
         "flt_rt": -1.68,
         "volume": 315195,
         "market_cap": 2589433925600
+      },
+      {
+        "stock_code": "226950",
+        "base_date": "2026-12-02",
+        "close_price": 110300,
+        "flt_rt": -0.9,
+        "volume": 217005,
+        "market_cap": 2589433925600
       }
     ],
     "222800": [
@@ -39368,6 +39688,14 @@
         "close_price": 113700,
         "flt_rt": 1.97,
         "volume": 884141,
+        "market_cap": 4435856570500
+      },
+      {
+        "stock_code": "222800",
+        "base_date": "2026-12-02",
+        "close_price": 117600,
+        "flt_rt": 3.43,
+        "volume": 1146108,
         "market_cap": 4435856570500
       }
     ],
@@ -40331,6 +40659,14 @@
         "flt_rt": -2.11,
         "volume": 1950806,
         "market_cap": 3505980000000
+      },
+      {
+        "stock_code": "403870",
+        "base_date": "2026-12-02",
+        "close_price": 43750,
+        "flt_rt": 4.92,
+        "volume": 3258953,
+        "market_cap": 3505980000000
       }
     ],
     "095340": [
@@ -41292,6 +41628,14 @@
         "close_price": 134300,
         "flt_rt": -2.68,
         "volume": 177610,
+        "market_cap": 2925194004000
+      },
+      {
+        "stock_code": "095340",
+        "base_date": "2026-12-02",
+        "close_price": 135100,
+        "flt_rt": 0.6,
+        "volume": 127751,
         "market_cap": 2925194004000
       }
     ],
@@ -42255,6 +42599,14 @@
         "flt_rt": -1.13,
         "volume": 1662439,
         "market_cap": 2171832760500
+      },
+      {
+        "stock_code": "319400",
+        "base_date": "2026-12-02",
+        "close_price": 18950,
+        "flt_rt": -1.71,
+        "volume": 1285191,
+        "market_cap": 2171832760500
       }
     ],
     "310210": [
@@ -43216,6 +43568,14 @@
         "close_price": 146100,
         "flt_rt": -5.01,
         "volume": 112730,
+        "market_cap": 2863227389400
+      },
+      {
+        "stock_code": "310210",
+        "base_date": "2026-12-02",
+        "close_price": 141800,
+        "flt_rt": -2.94,
+        "volume": 94579,
         "market_cap": 2863227389400
       }
     ],
@@ -44179,6 +44539,14 @@
         "flt_rt": -1.13,
         "volume": 2051125,
         "market_cap": 2258997685050
+      },
+      {
+        "stock_code": "178320",
+        "base_date": "2026-12-02",
+        "close_price": 34200,
+        "flt_rt": -2.43,
+        "volume": 2125889,
+        "market_cap": 2258997685050
       }
     ],
     "240810": [
@@ -45140,6 +45508,14 @@
         "close_price": 73500,
         "flt_rt": -0.41,
         "volume": 801862,
+        "market_cap": 3622391893800
+      },
+      {
+        "stock_code": "240810",
+        "base_date": "2026-12-02",
+        "close_price": 74500,
+        "flt_rt": 1.36,
+        "volume": 722141,
         "market_cap": 3622391893800
       }
     ],
@@ -46103,6 +46479,14 @@
         "flt_rt": -3.9,
         "volume": 330717,
         "market_cap": 2562713909600
+      },
+      {
+        "stock_code": "141080",
+        "base_date": "2026-12-02",
+        "close_price": 67500,
+        "flt_rt": 1.5,
+        "volume": 325298,
+        "market_cap": 2562713909600
       }
     ],
     "039030": [
@@ -47064,6 +47448,14 @@
         "close_price": 321500,
         "flt_rt": -1.68,
         "volume": 82551,
+        "market_cap": 4028492850000
+      },
+      {
+        "stock_code": "039030",
+        "base_date": "2026-12-02",
+        "close_price": 325000,
+        "flt_rt": 1.09,
+        "volume": 64371,
         "market_cap": 4028492850000
       }
     ],
@@ -48027,6 +48419,14 @@
         "flt_rt": -1.64,
         "volume": 427352,
         "market_cap": 4467328026000
+      },
+      {
+        "stock_code": "108490",
+        "base_date": "2026-12-02",
+        "close_price": 295500,
+        "flt_rt": -1.34,
+        "volume": 346997,
+        "market_cap": 4467328026000
       }
     ],
     "298380": [
@@ -48988,6 +49388,14 @@
         "close_price": 48100,
         "flt_rt": -3.41,
         "volume": 683631,
+        "market_cap": 2788175657400
+      },
+      {
+        "stock_code": "298380",
+        "base_date": "2026-12-02",
+        "close_price": 46700,
+        "flt_rt": -2.91,
+        "volume": 544788,
         "market_cap": 2788175657400
       }
     ],
@@ -49951,6 +50359,14 @@
         "flt_rt": -3.32,
         "volume": 203865,
         "market_cap": 2320076325000
+      },
+      {
+        "stock_code": "087010",
+        "base_date": "2026-12-02",
+        "close_price": 97500,
+        "flt_rt": 1.35,
+        "volume": 111783,
+        "market_cap": 2320076325000
       }
     ],
     "028300": [
@@ -50912,6 +51328,14 @@
         "close_price": 29850,
         "flt_rt": -1.16,
         "volume": 460561,
+        "market_cap": 4025075539400
+      },
+      {
+        "stock_code": "028300",
+        "base_date": "2026-12-02",
+        "close_price": 29350,
+        "flt_rt": -1.68,
+        "volume": 416818,
         "market_cap": 4025075539400
       }
     ],
@@ -51875,6 +52299,14 @@
         "flt_rt": -1.3,
         "volume": 501734,
         "market_cap": 4107818715000
+      },
+      {
+        "stock_code": "058470",
+        "base_date": "2026-12-02",
+        "close_price": 53600,
+        "flt_rt": 0.75,
+        "volume": 677826,
+        "market_cap": 4107818715000
       }
     ],
     "000250": [
@@ -52836,6 +53268,14 @@
         "close_price": 188600,
         "flt_rt": -2.03,
         "volume": 143673,
+        "market_cap": 4515563360000
+      },
+      {
+        "stock_code": "000250",
+        "base_date": "2026-12-02",
+        "close_price": 193600,
+        "flt_rt": 2.65,
+        "volume": 125121,
         "market_cap": 4515563360000
       }
     ],
@@ -53799,6 +54239,14 @@
         "flt_rt": -1.8,
         "volume": 1585540,
         "market_cap": 7748402870700
+      },
+      {
+        "stock_code": "036930",
+        "base_date": "2026-12-02",
+        "close_price": 165500,
+        "flt_rt": 1.1,
+        "volume": 1343303,
+        "market_cap": 7748402870700
       }
     ],
     "277810": [
@@ -54760,6 +55208,14 @@
         "close_price": 584000,
         "flt_rt": 1.92,
         "volume": 284966,
+        "market_cap": 11116118634000
+      },
+      {
+        "stock_code": "277810",
+        "base_date": "2026-12-02",
+        "close_price": 567000,
+        "flt_rt": -2.91,
+        "volume": 244562,
         "market_cap": 11116118634000
       }
     ],
@@ -55723,6 +56179,14 @@
         "flt_rt": -1.86,
         "volume": 650210,
         "market_cap": 10223944245600
+      },
+      {
+        "stock_code": "086520",
+        "base_date": "2026-12-02",
+        "close_price": 72500,
+        "flt_rt": -1.89,
+        "volume": 580463,
+        "market_cap": 10223944245600
       }
     ],
     "196170": [
@@ -56685,6 +57149,14 @@
         "flt_rt": -1.55,
         "volume": 425602,
         "market_cap": 13502062085400
+      },
+      {
+        "stock_code": "196170",
+        "base_date": "2026-12-02",
+        "close_price": 189800,
+        "flt_rt": -0.52,
+        "volume": 318207,
+        "market_cap": 13502062085400
       }
     ],
     "247540": [
@@ -57646,6 +58118,14 @@
         "close_price": 93200,
         "flt_rt": -1.89,
         "volume": 299015,
+        "market_cap": 10234485280000
+      },
+      {
+        "stock_code": "247540",
+        "base_date": "2026-12-02",
+        "close_price": 91400,
+        "flt_rt": -1.93,
+        "volume": 373476,
         "market_cap": 10234485280000
       }
     ],
@@ -58879,6 +59359,14 @@
         "base_date": "2026-12-03",
         "close_price": 432.03,
         "flt_rt": 1.6613,
+        "volume": 0,
+        "market_cap": 768738890000
+      },
+      {
+        "stock_code": "V",
+        "base_date": "2026-12-04",
+        "close_price": 430.33,
+        "flt_rt": -0.6419,
         "volume": 0,
         "market_cap": 768738890000
       }
@@ -60115,6 +60603,14 @@
         "flt_rt": 0.6695,
         "volume": 0,
         "market_cap": 869419993916
+      },
+      {
+        "stock_code": "JPM",
+        "base_date": "2026-12-04",
+        "close_price": 320.91,
+        "flt_rt": -1.2888,
+        "volume": 0,
+        "market_cap": 854654859773
       }
     ],
     "META": [
@@ -61341,6 +61837,14 @@
         "flt_rt": 0.7171,
         "volume": 0,
         "market_cap": 1619302077028
+      },
+      {
+        "stock_code": "META",
+        "base_date": "2026-12-04",
+        "close_price": 627.51,
+        "flt_rt": -2.9073,
+        "volume": 0,
+        "market_cap": 1615697690055
       }
     ],
     "TSLA": [
@@ -62575,6 +63079,14 @@
         "flt_rt": -0.3581,
         "volume": 0,
         "market_cap": 1673447917962
+      },
+      {
+        "stock_code": "TSLA",
+        "base_date": "2026-12-04",
+        "close_price": 424.76,
+        "flt_rt": 0.04,
+        "volume": 0,
+        "market_cap": 1689922637380
       }
     ],
     "AVGO": [
@@ -63809,6 +64321,14 @@
         "flt_rt": -0.6582,
         "volume": 0,
         "market_cap": 1607233376375
+      },
+      {
+        "stock_code": "AVGO",
+        "base_date": "2026-12-04",
+        "close_price": 344.08,
+        "flt_rt": 1.093,
+        "volume": 0,
+        "market_cap": 1646453994864
       }
     ],
     "AMZN": [
@@ -65043,6 +65563,14 @@
         "flt_rt": 0.019,
         "volume": 0,
         "market_cap": 2844882581022
+      },
+      {
+        "stock_code": "AMZN",
+        "base_date": "2026-12-04",
+        "close_price": 258.78,
+        "flt_rt": -1.4059,
+        "volume": 0,
+        "market_cap": 2818228090636
       }
     ],
     "MSFT": [
@@ -66277,6 +66805,14 @@
         "flt_rt": -0.6772,
         "volume": 0,
         "market_cap": 3498740005583
+      },
+      {
+        "stock_code": "MSFT",
+        "base_date": "2026-12-04",
+        "close_price": 467.11,
+        "flt_rt": -1.9788,
+        "volume": 0,
+        "market_cap": 3476944250431
       }
     ],
     "AAPL": [
@@ -67511,6 +68047,14 @@
         "flt_rt": -0.0769,
         "volume": 0,
         "market_cap": 5098906607692
+      },
+      {
+        "stock_code": "AAPL",
+        "base_date": "2026-12-04",
+        "close_price": 346.85,
+        "flt_rt": -1.1683,
+        "volume": 0,
+        "market_cap": 5020723609654
       }
     ],
     "GOOGL": [
@@ -68745,6 +69289,14 @@
         "flt_rt": -2.4052,
         "volume": 0,
         "market_cap": 3589602120000
+      },
+      {
+        "stock_code": "GOOGL",
+        "base_date": "2026-12-04",
+        "close_price": 291.71,
+        "flt_rt": 0.0274,
+        "volume": 0,
+        "market_cap": 3586282740000
       }
     ],
     "NVDA": [
@@ -69979,6 +70531,14 @@
         "flt_rt": -3.0063,
         "volume": 0,
         "market_cap": 3625121957632
+      },
+      {
+        "stock_code": "NVDA",
+        "base_date": "2026-12-04",
+        "close_price": 150.57,
+        "flt_rt": -0.758,
+        "volume": 0,
+        "market_cap": 3648258029353
       }
     ]
   }
