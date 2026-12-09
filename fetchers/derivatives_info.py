@@ -15,14 +15,14 @@ from utils.common import supabase_upsert, now_kst, today_kst, data_go_kr_get
 logger = logging.getLogger(__name__)
 API_KEY = os.environ.get('DATA_GO_KR_API_KEY', '')
 KST = pytz.timezone('Asia/Seoul')
-BASE_URL = "https://apis.data.go.kr/1160100/service/GetDerivativeProductInfoService"
+BASE_URL = "https://apis.data.go.kr/1160100/GetDerivativeProductInfoService_V2"
 
 def get_recent_date(days_back: int = 10) -> str:
     now = datetime.now(KST)
     return (now - timedelta(days=days_back)).strftime('%Y%m%d')
 
 def collect_futures(begin_date: str) -> list:
-    url = f"{BASE_URL}/getStockFuturesPriceInfo"
+    url = f"{BASE_URL}/getStockFuturesPriceInfo_V2"
     params = {'resultType':'json','numOfRows':100,'pageNo':1,'beginBasDt':begin_date}
     try:
         res = data_go_kr_get(url, API_KEY, params)

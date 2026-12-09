@@ -21,7 +21,7 @@ import yfinance as yf
 logger = logging.getLogger(__name__)
 API_KEY = os.environ.get('DATA_GO_KR_API_KEY', '')
 KST = pytz.timezone('Asia/Seoul')
-BASE_URL = "https://apis.data.go.kr/1160100/service/GetGeneralProductInfoService/getGoldPriceInfo"
+BASE_URL = "https://apis.data.go.kr/1160100/GetGeneralProductInfoService_V2/getGoldPriceInfo_V2"
 ITMS_NM = "금 99.99_1kg"
 GRAMS_PER_TROY_OZ = 31.1034768
 

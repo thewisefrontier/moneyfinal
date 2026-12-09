@@ -62,7 +62,7 @@ def fetch_page_with_retry(url: str, params: dict, market: str, page: int):
 
 def fetch_price_pages(market: str, date_params: dict) -> list:
     """getStockPriceInfo 페이징 조회 (전 종목 커버)"""
-    url = f"{BASE_URL}/GetStockSecuritiesInfoService/getStockPriceInfo"
+    url = "https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2"  # V1(/service/…/getStockPriceInfo)은 2026-12 폐기(코드 12)
     all_items, page = [], 1
     while True:
         params = {'resultType': 'json', 'numOfRows': PAGE_SIZE, 'pageNo': page,
@@ -155,7 +155,7 @@ def upsert_batched(rows: list, batch: int = 1000):
 
 
 def fetch_krx_stocks() -> list:
-    url = f"{BASE_URL}/GetKrxListedInfoService/getItemInfo"
+    url = "https://apis.data.go.kr/1160100/GetKrxListedInfoService_V2/getItemInfo_V2"
     results = []
     for market in ['KOSPI', 'KOSDAQ']:
         params = {'resultType': 'json', 'numOfRows': 2000, 'pageNo': 1, 'mrktCtg': market}

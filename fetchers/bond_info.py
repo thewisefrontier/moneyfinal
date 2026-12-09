@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 API_KEY = os.environ.get('DATA_GO_KR_API_KEY', '')
 ECOS_API_KEY = os.environ.get('ECOS_API_KEY', '')
 KST = pytz.timezone('Asia/Seoul')
-BASE_URL = "https://apis.data.go.kr/1160100/service/GetBondSecuritiesInfoService/getBondPriceInfo"
+BASE_URL = "https://apis.data.go.kr/1160100/GetBondSecuritiesInfoService_V2/getBondPriceInfo_V2"
 
 # ECOS 817Y002(시장금리, 일별) 항목명에 포함될 것으로 예상되는 키워드 -> 우리 지표코드 매핑
 # (항목코드를 하드코딩하지 않고 StatisticItemList 조회 결과에서 이름으로 매칭)

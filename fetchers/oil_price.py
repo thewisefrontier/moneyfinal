@@ -28,7 +28,7 @@ logger = logging.getLogger(__name__)
 API_KEY = os.environ.get('DATA_GO_KR_API_KEY', '')
 OPINET_API_KEY = os.environ.get('OPINET_API_KEY', '')
 KST = pytz.timezone('Asia/Seoul')
-BASE_URL = "https://apis.data.go.kr/1160100/service/GetGeneralProductInfoService/getOilPriceInfo"
+BASE_URL = "https://apis.data.go.kr/1160100/GetGeneralProductInfoService_V2/getOilPriceInfo_V2"
 OPINET_URL = "https://www.opinet.co.kr/api/avgAllPrice.do"
 
 OIL_TYPES = {

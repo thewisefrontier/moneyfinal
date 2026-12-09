@@ -16,7 +16,7 @@ import yfinance as yf
 logger = logging.getLogger(__name__)
 API_KEY = os.environ.get('DATA_GO_KR_API_KEY', '')
 KST = pytz.timezone('Asia/Seoul')
-BASE_URL = "https://apis.data.go.kr/1160100/service/GetMarketIndexInfoService/getStockMarketIndex"
+BASE_URL = "https://apis.data.go.kr/1160100/GetMarketIndexInfoService_V2/getStockMarketIndex_V2"
 
 INDICES = [
     {'idxNm': '코스피',     'indicator_code': 'KOSPI',    'indicator_name': '코스피 지수', 'yf_symbol': '^KS11'},
