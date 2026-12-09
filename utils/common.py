@@ -134,6 +134,17 @@ def _d1_query(sql: str, params: list = None, timeout: int = 30) -> list:
     return results[0].get('results') or []
 
 
+# data.go.kr 호출 실패 기록. 대부분의 수집기가 예외를 삼키고 "완료"로 끝나서(2026-12 V1 폐기 때
+# 시세·지수·채권이 며칠간 조용히 멈춤) 러너가 이 목록으로 실패 여부를 판단한다.
+API_ERRORS: list = []
+
+
+def _record_api_error(url: str, detail: str):
+    API_ERRORS.append((url, detail))
+    if os.environ.get('GITHUB_ACTIONS'):  # 작업은 실패시키지 않고 실행 요약에 경고만 남김
+        print(f"::warning title=data.go.kr 오류::{url.split('1160100/')[-1]} {detail}")
+
+
 def data_go_kr_get(url: str, service_key: str, params: dict, timeout: int = 15,
                     max_retries: int = 3) -> requests.Response:
     """
@@ -152,6 +163,7 @@ def data_go_kr_get(url: str, service_key: str, params: dict, timeout: int = 15,
         try:
             res = requests.get(url, params=all_params, timeout=timeout)
             if res.status_code >= 400:
+                _record_api_error(url, f"HTTP {res.status_code} {' '.join(res.text[:200].split())}")
                 logging.error(
                     f"[API 오류] HTTP {res.status_code} "
                     f"| URL: {url} "
@@ -164,6 +176,7 @@ def data_go_kr_get(url: str, service_key: str, params: dict, timeout: int = 15,
             logging.warning(f"[data.go.kr] {url} 시도 {attempt}/{max_retries} 실패: {type(e).__name__}")
             if attempt < max_retries:
                 time.sleep(3)
+    _record_api_error(url, f"{max_retries}회 재시도 모두 실패: {type(last_err).__name__}")
     logging.error(f"[data.go.kr] {url} {max_retries}회 재시도 모두 실패: {type(last_err).__name__}")
     raise last_err
 
