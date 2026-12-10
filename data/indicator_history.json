@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "history": {
     "USD_KRW": [
       {
@@ -1078,6 +1078,13 @@
         "indicator_name": "원달러 환율",
         "reference_date": "2026-12-09",
         "value": 1316.8,
+        "unit": "원"
+      },
+      {
+        "indicator_code": "USD_KRW",
+        "indicator_name": "원달러 환율",
+        "reference_date": "2026-12-10",
+        "value": 1320,
         "unit": "원"
       }
     ],
@@ -2315,6 +2322,13 @@
         "reference_date": "2026-12-09",
         "value": 4,
         "unit": "%"
+      },
+      {
+        "indicator_code": "FED_RATE",
+        "indicator_name": "미국 기준금리",
+        "reference_date": "2026-12-10",
+        "value": 4,
+        "unit": "%"
       }
     ],
     "M2_TOTAL": [
@@ -3448,6 +3462,13 @@
         "reference_date": "2026-12-09",
         "value": 5256.59,
         "unit": "pt"
+      },
+      {
+        "indicator_code": "KOSPI",
+        "indicator_name": "코스피 지수",
+        "reference_date": "2026-12-10",
+        "value": 5351.09,
+        "unit": "pt"
       }
     ],
     "KOSDAQ": [
@@ -4493,6 +4514,13 @@
         "reference_date": "2026-12-09",
         "value": 724.05,
         "unit": "pt"
+      },
+      {
+        "indicator_code": "KOSDAQ",
+        "indicator_name": "코스닥 지수",
+        "reference_date": "2026-12-10",
+        "value": 733.78,
+        "unit": "pt"
       }
     ],
     "KOSPI200": [
@@ -5523,6 +5551,13 @@
         "indicator_name": "코스피 200",
         "reference_date": "2026-12-09",
         "value": 808.39,
+        "unit": "pt"
+      },
+      {
+        "indicator_code": "KOSPI200",
+        "indicator_name": "코스피 200",
+        "reference_date": "2026-12-10",
+        "value": 823.9,
         "unit": "pt"
       }
     ],
@@ -6646,6 +6681,13 @@
         "reference_date": "2026-12-09",
         "value": 124.5892,
         "unit": "Index"
+      },
+      {
+        "indicator_code": "USD_INDEX",
+        "indicator_name": "달러 인덱스(DXY)",
+        "reference_date": "2026-12-10",
+        "value": 124.5892,
+        "unit": "Index"
       }
     ],
     "US_SP500": [
@@ -7733,6 +7775,13 @@
         "reference_date": "2026-12-09",
         "value": 7222.54,
         "unit": "Index"
+      },
+      {
+        "indicator_code": "US_SP500",
+        "indicator_name": "S&P 500",
+        "reference_date": "2026-12-10",
+        "value": 7257.08,
+        "unit": "Index"
       }
     ],
     "US_DJIA": [
@@ -8812,6 +8861,13 @@
         "indicator_name": "다우존스 산업평균",
         "reference_date": "2026-12-08",
         "value": 50420.61,
+        "unit": "Index"
+      },
+      {
+        "indicator_code": "US_DJIA",
+        "indicator_name": "다우존스 산업평균",
+        "reference_date": "2026-12-10",
+        "value": 50735.17,
         "unit": "Index"
       }
     ],
@@ -9899,6 +9955,13 @@
         "indicator_name": "나스닥 종합지수",
         "reference_date": "2026-12-09",
         "value": 24026.1,
+        "unit": "Index"
+      },
+      {
+        "indicator_code": "US_NASDAQ",
+        "indicator_name": "나스닥 종합지수",
+        "reference_date": "2026-12-10",
+        "value": 24063.38,
         "unit": "Index"
       }
     ],
@@ -11022,6 +11085,13 @@
         "reference_date": "2026-12-09",
         "value": 337.476,
         "unit": "Index"
+      },
+      {
+        "indicator_code": "US_CPI",
+        "indicator_name": "미국 소비자물가지수(CPI)",
+        "reference_date": "2026-12-10",
+        "value": 337.476,
+        "unit": "Index"
       }
     ],
     "US_YIELD_CURVE": [
@@ -12136,6 +12206,13 @@
         "indicator_name": "미국 장단기 금리차(10Y-2Y)",
         "reference_date": "2026-12-08",
         "value": 0.22,
+        "unit": "%"
+      },
+      {
+        "indicator_code": "US_YIELD_CURVE",
+        "indicator_name": "미국 장단기 금리차(10Y-2Y)",
+        "reference_date": "2026-12-10",
+        "value": 0.14,
         "unit": "%"
       }
     ],
@@ -13252,6 +13329,13 @@
         "reference_date": "2026-12-09",
         "value": 23.26,
         "unit": "Index"
+      },
+      {
+        "indicator_code": "VIX",
+        "indicator_name": "VIX 공포지수",
+        "reference_date": "2026-12-10",
+        "value": 21.83,
+        "unit": "Index"
       }
     ],
     "WTI": [
@@ -14367,6 +14451,13 @@
         "reference_date": "2026-12-09",
         "value": 86.72,
         "unit": "USD/배럴"
+      },
+      {
+        "indicator_code": "WTI",
+        "indicator_name": "WTI 원유가격",
+        "reference_date": "2026-12-10",
+        "value": 84.21,
+        "unit": "USD/배럴"
       }
     ],
     "GOLD": [
@@ -15152,6 +15243,13 @@
         "indicator_name": "금 가격 (국제 금선물 환산)",
         "reference_date": "2026-12-09",
         "value": 160047.4,
+        "unit": "원/g"
+      },
+      {
+        "indicator_code": "GOLD",
+        "indicator_name": "금 가격 (국제 금선물 환산)",
+        "reference_date": "2026-12-10",
+        "value": 160589.12,
         "unit": "원/g"
       }
     ]
