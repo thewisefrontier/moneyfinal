@@ -269,7 +269,7 @@ def run_daily():
 
 def run_backfill(days: int = 35, only_new: bool = False):
     """RSI 계산용 과거 시세 백필. endBasDt는 '검색값보다 작은' 조건이므로 내일 날짜 사용.
-    only_new=True(로컬 일일 갱신용): 이미 저장된 과거 날짜는 다시 쓰지 않는다(only_new_dates 참고).
+    only_new=True(로컬 일일 갱신용): data.go.kr 최신 날짜 하루치만, 그 날짜 저장 종목 수가 모자랄 때만 쓴다.
     전종목 10일치를 매번 upsert하면 D1 계정 공용 쓰기 한도(10만 행/일)를 한 번에 소진한다."""
     now = datetime.now(KST)
     begin = (now - timedelta(days=days)).strftime('%Y%m%d')
@@ -281,9 +281,13 @@ def run_backfill(days: int = 35, only_new: bool = False):
             logger.warning(f"❌ {market}: 백필 데이터 없음")
             continue
         rows = process_stock_prices(items, market)
-        if only_new:
-            rows = skip_complete_dates(dedupe(only_new_dates(rows, market)), market)
         rows = dedupe(rows)
+        if only_new and rows:
+            # 가장 최근 날짜 하루치만, 그 날짜의 저장 종목 수가 모자랄 때만 쓴다.
+            # (이전엔 '저장된 마지막 날짜 이후'만 썼는데, Yahoo 상위 100종목이 항상 하루 이틀 앞서 저장돼
+            #  data.go.kr 전종목이 전부 걸러졌다 - 2026-09-23 이후 비상위 종목 시세가 11월 말에 멈춰 있었음.)
+            last = max(r['base_date'] for r in rows)
+            rows = skip_complete_dates([r for r in rows if r['base_date'] == last], market)
         upsert_batched(rows)
         logger.info(f"✅ {market} 백필: {len(rows)}건")
 
