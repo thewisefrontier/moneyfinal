@@ -255,6 +255,7 @@ def localize(name, s, enset):
     # 검색엔진용 언어 대응 링크
     alt = (f'<link rel="alternate" hreflang="en" href="{SITE}/en/{page}">\n<link rel="alternate" hreflang="ko" href="{SITE}/{page}">\n'
            f'<link rel="alternate" hreflang="x-default" href="{SITE}/{page}">\n')
+    s = re.sub(r'<link rel="alternate" hreflang=[^>]*>(\r?\n)?', '', s)  # 원본에서 복사된 태그 제거(중복 방지)
     s = re.sub(r'(<link rel="canonical"[^>]*>\n?)', lambda m: m.group(1) + alt, s, count=1)
     return s
 
