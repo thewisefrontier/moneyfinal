@@ -2,6 +2,21 @@
   "updated_at": "2026-12-22",
   "indicators": [
     {
+      "id": 46696,
+      "indicator_code": "BASE_RATE",
+      "indicator_name": "한국은행 기준금리",
+      "category": "금리",
+      "value": 3.25,
+      "prev_value": 3.25,
+      "unit": "%",
+      "signal": "yellow",
+      "source": "한국은행 ECOS",
+      "reference_date": "2026-12-22",
+      "summary_text": null,
+      "fetched_at": "2026-12-22T12:36:16.220024+09:00",
+      "created_at": "2026-12-22 03:36:16"
+    },
+    {
       "id": 46695,
       "indicator_code": "BOND_CORPAA3Y",
       "indicator_name": "회사채(AA-, 3년)",
@@ -11325,21 +11340,6 @@
       "summary_text": "파생 선물 두산로보틱스 56700.00pt",
       "fetched_at": "2026-12-17T05:30:22.394716+09:00",
       "created_at": "2026-12-16 20:30:25"
-    },
-    {
-      "id": 43994,
-      "indicator_code": "BASE_RATE",
-      "indicator_name": "한국은행 기준금리",
-      "category": "금리",
-      "value": 3.25,
-      "prev_value": 3.25,
-      "unit": "%",
-      "signal": "yellow",
-      "source": "한국은행 ECOS",
-      "reference_date": "2026-12-16",
-      "summary_text": null,
-      "fetched_at": "2026-12-16T01:17:43.577924+09:00",
-      "created_at": "2026-12-15 16:17:43"
     },
     {
       "id": 43634,
@@ -77268,6 +77268,68 @@
     }
   ],
   "by_category": {
+    "금리": [
+      {
+        "id": 46696,
+        "indicator_code": "BASE_RATE",
+        "indicator_name": "한국은행 기준금리",
+        "category": "금리",
+        "value": 3.25,
+        "prev_value": 3.25,
+        "unit": "%",
+        "signal": "yellow",
+        "source": "한국은행 ECOS",
+        "reference_date": "2026-12-22",
+        "summary_text": null,
+        "fetched_at": "2026-12-22T12:36:16.220024+09:00",
+        "created_at": "2026-12-22 03:36:16"
+      },
+      {
+        "id": 46660,
+        "indicator_code": "US_10Y_TREASURY",
+        "indicator_name": "미국 10년물 국채금리",
+        "category": "금리",
+        "value": 4.98,
+        "prev_value": 4.99,
+        "unit": "%",
+        "signal": "green",
+        "source": "FRED (미국 연준)",
+        "reference_date": "2026-12-22",
+        "summary_text": null,
+        "fetched_at": "2026-12-22T12:02:14.112639+09:00",
+        "created_at": "2026-12-22 03:02:15"
+      },
+      {
+        "id": 46654,
+        "indicator_code": "US_YIELD_CURVE",
+        "indicator_name": "미국 장단기 금리차(10Y-2Y)",
+        "category": "금리",
+        "value": 0.16,
+        "prev_value": 0.17,
+        "unit": "%",
+        "signal": "yellow",
+        "source": "FRED (미국 연준)",
+        "reference_date": "2026-12-22",
+        "summary_text": null,
+        "fetched_at": "2026-12-22T12:02:12.111315+09:00",
+        "created_at": "2026-12-22 03:02:15"
+      },
+      {
+        "id": 46651,
+        "indicator_code": "FED_RATE",
+        "indicator_name": "미국 기준금리",
+        "category": "금리",
+        "value": 4.25,
+        "prev_value": 4.25,
+        "unit": "%",
+        "signal": "yellow",
+        "source": "FRED (미국 연준)",
+        "reference_date": "2026-12-22",
+        "summary_text": null,
+        "fetched_at": "2026-12-22T12:02:11.281507+09:00",
+        "created_at": "2026-12-22 03:02:15"
+      }
+    ],
     "채권금리": [
       {
         "id": 46695,
@@ -88211,68 +88273,6 @@
         "summary_text": null,
         "fetched_at": "2026-12-22T12:02:14.582990+09:00",
         "created_at": "2026-12-22 03:02:15"
-      }
-    ],
-    "금리": [
-      {
-        "id": 46660,
-        "indicator_code": "US_10Y_TREASURY",
-        "indicator_name": "미국 10년물 국채금리",
-        "category": "금리",
-        "value": 4.98,
-        "prev_value": 4.99,
-        "unit": "%",
-        "signal": "green",
-        "source": "FRED (미국 연준)",
-        "reference_date": "2026-12-22",
-        "summary_text": null,
-        "fetched_at": "2026-12-22T12:02:14.112639+09:00",
-        "created_at": "2026-12-22 03:02:15"
-      },
-      {
-        "id": 46654,
-        "indicator_code": "US_YIELD_CURVE",
-        "indicator_name": "미국 장단기 금리차(10Y-2Y)",
-        "category": "금리",
-        "value": 0.16,
-        "prev_value": 0.17,
-        "unit": "%",
-        "signal": "yellow",
-        "source": "FRED (미국 연준)",
-        "reference_date": "2026-12-22",
-        "summary_text": null,
-        "fetched_at": "2026-12-22T12:02:12.111315+09:00",
-        "created_at": "2026-12-22 03:02:15"
-      },
-      {
-        "id": 46651,
-        "indicator_code": "FED_RATE",
-        "indicator_name": "미국 기준금리",
-        "category": "금리",
-        "value": 4.25,
-        "prev_value": 4.25,
-        "unit": "%",
-        "signal": "yellow",
-        "source": "FRED (미국 연준)",
-        "reference_date": "2026-12-22",
-        "summary_text": null,
-        "fetched_at": "2026-12-22T12:02:11.281507+09:00",
-        "created_at": "2026-12-22 03:02:15"
-      },
-      {
-        "id": 43994,
-        "indicator_code": "BASE_RATE",
-        "indicator_name": "한국은행 기준금리",
-        "category": "금리",
-        "value": 3.25,
-        "prev_value": 3.25,
-        "unit": "%",
-        "signal": "yellow",
-        "source": "한국은행 ECOS",
-        "reference_date": "2026-12-16",
-        "summary_text": null,
-        "fetched_at": "2026-12-16T01:17:43.577924+09:00",
-        "created_at": "2026-12-15 16:17:43"
       }
     ],
     "시장위험": [
