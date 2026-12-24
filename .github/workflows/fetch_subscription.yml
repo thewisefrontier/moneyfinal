@@ -19,7 +19,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 청약홈·LH 공고 수집
         env:
-          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY_DEC }}
         run: python fetchers/subscription.py
       - name: 커밋 및 배포
         if: ${{ !cancelled() }}   # 일부 출처만 실패해도 받아온 데이터는 올린다
