@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="아파트 분양·임대 청약 일정을 한눈에. 청약홈과 LH 공고의 특별공급 접수일, 유형별 세대수, 신청현황, 분양가를 매일 갱신합니다.">
+<link rel="canonical" href="https://moneyfinal.pages.dev/subscription">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="머니파이널">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="청약·특별공급 일정 (청약홈·LH) | 머니파이널">
+<meta property="og:description" content="아파트 분양·임대 청약 일정을 한눈에. 청약홈과 LH 공고의 특별공급 접수일, 유형별 세대수, 신청현황, 분양가를 매일 갱신합니다.">
+<meta property="og:url" content="https://moneyfinal.pages.dev/subscription">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="청약·특별공급 일정 (청약홈·LH) | 머니파이널">
+<meta name="twitter:description" content="아파트 분양·임대 청약 일정을 한눈에. 청약홈과 LH 공고의 특별공급 접수일, 유형별 세대수, 신청현황, 분양가를 매일 갱신합니다.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"청약·특별공급 일정","description":"아파트 분양·임대 청약 일정을 한눈에. 청약홈과 LH 공고의 특별공급 접수일, 유형별 세대수, 신청현황, 분양가를 매일 갱신합니다.","url":"https://moneyfinal.pages.dev/subscription","inLanguage":"ko"}</script>
+<title>청약·특별공급 일정 (청약홈·LH) | 머니파이널</title>
+<style>:root[data-theme="dark"]{--bg:#0d1117;--bg2:#161b22;--bg3:#1c2128;--border:#30363d;--text:#e6edf3;--text2:#8b949e;--green:#3fb950;--red:#f85149;--yellow:#d29922;--blue:#388bfd;--accent:#388bfd}
+:root[data-theme="light"]{--bg:#fff;--bg2:#f6f8fa;--bg3:#eaeef2;--border:#d0d7de;--text:#1f2328;--text2:#656d76;--green:#1a7f37;--red:#cf222e;--yellow:#9a6700;--blue:#0969da;--accent:#0969da}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.5}
+a{color:inherit;text-decoration:none}
+header{background:var(--bg2);border-bottom:1px solid var(--border);padding:0 24px;height:52px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:30px;z-index:100}
+.logo{font-size:18px;font-weight:700;color:var(--accent);letter-spacing:-0.5px;white-space:nowrap;flex-shrink:0}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}nav::-webkit-scrollbar{display:none}nav a{flex-shrink:0}
+nav a{color:var(--text2);text-decoration:none;padding:6px 10px;border-radius:6px;font-size:13px;font-weight:500;transition:all .15s;white-space:nowrap}
+nav a:hover,nav a.active{color:var(--text);background:var(--bg3)}
+.theme-btn{background:none;border:1px solid var(--border);color:var(--text2);padding:5px 10px;border-radius:6px;cursor:pointer;font-size:13px}
+.menu-btn{display:none;background:none;border:1px solid var(--border);color:var(--text2);padding:5px 10px;border-radius:6px;cursor:pointer;font-size:15px;line-height:1}
+@media(max-width:860px){.menu-btn{display:block}nav{display:none;position:fixed;top:82px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--border);flex-direction:column;gap:0;padding:8px;max-height:calc(100vh - 82px);overflow-y:auto;z-index:102}nav.open{display:flex}nav a{padding:12px 14px;width:100%}}
+main{max-width:1200px;margin:0 auto;padding:24px 16px}
+.sec-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.sec-title{font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}
+.sec-title::before{content:"";display:block;width:3px;height:16px;background:var(--accent);border-radius:2px}
+.sec-more{font-size:12px;color:var(--text2)}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-bottom:24px}
+.card-hd{padding:12px 16px;border-bottom:1px solid var(--border)}
+.card-title{font-size:13px;font-weight:600}
+.filter-tabs{display:flex;gap:8px;padding:10px 16px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.ft{font-size:12px;padding:3px 10px;border-radius:20px;border:1px solid var(--border);background:none;color:var(--text2);cursor:pointer;transition:all .15s}
+.ft.active,.ft:hover{border-color:var(--accent);color:var(--accent);background:rgba(56,139,253,.1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+@media(max-width:600px){.grid4{grid-template-columns:repeat(2,1fr)}}
+.kpi{display:block;background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:16px;transition:border-color .15s}
+.kpi:hover{border-color:var(--accent)}
+.kpi-label{font-size:11px;color:var(--text2);font-weight:500;margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
+.kpi-value{font-size:22px;font-weight:700;letter-spacing:-.5px;margin-bottom:4px}
+.kpi-sub{font-size:12px;color:var(--text2)}
+.row{display:grid;padding:10px 16px;border-bottom:1px solid var(--border);align-items:center;transition:background .1s}
+.row:last-child{border-bottom:none}
+.row:hover{background:var(--bg3)}
+.up{color:var(--green)}.down{color:var(--red)}.neutral{color:var(--text2)}
+.loading{color:var(--text2);font-size:13px;padding:20px;text-align:center}
+.empty{color:var(--text2);font-size:13px;padding:40px;text-align:center}
+.disclaimer{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px 16px;font-size:11px;color:var(--text2);text-align:center;margin-top:24px}
+footer{border-top:1px solid var(--border);padding:20px;text-align:center;font-size:11px;color:var(--text2);margin-top:40px}
+.ticker{background:var(--bg2);border-bottom:1px solid var(--border);overflow:hidden;height:30px;display:flex;align-items:center;position:sticky;top:0;z-index:101}
+.ticker-inner{display:flex;gap:28px;animation:ticker 50s linear infinite;white-space:nowrap;padding:0 16px}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ti{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text2)}
+.ti .name{color:var(--text);font-weight:500}
+.rate-row{grid-template-columns:2fr 1fr auto}
+.rb{font-size:13px;font-weight:600}
+.rp{font-size:11px;color:var(--text2);margin-top:2px}
+.period{font-size:11px;color:var(--text2);background:var(--bg3);padding:2px 8px;border-radius:4px;text-align:center;align-self:center}
+.rmax{font-size:15px;font-weight:700;color:var(--green);text-align:right}
+.rbase{font-size:11px;color:var(--text2);text-align:right;margin-top:2px}
+.ind-row{grid-template-columns:1fr auto}
+.ind-name{font-size:13px;font-weight:500}
+.ind-val{font-size:14px;font-weight:700;text-align:right}
+.ind-unit{font-size:11px;color:var(--text2)}
+.briefing{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:20px;margin-bottom:24px}
+.br-date{font-size:11px;color:var(--text2);margin-bottom:6px}
+.br-hl{font-size:16px;font-weight:600;margin-bottom:16px}
+.br-sec-label{font-size:11px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
+.br-text{font-size:13.5px;color:var(--text);line-height:1.9;margin-bottom:12px}
+.uf-form{display:grid;grid-template-columns:3fr 1fr 1fr;gap:12px;padding:16px;align-items:end}
+.fld label{display:block;font-size:11px;color:var(--text2);margin-bottom:4px;font-weight:600}
+.fld input,.fld select{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:8px 10px;font-size:13px}
+.suggest{position:relative}
+.sg-list{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--bg2);border:1px solid var(--border);border-radius:6px;max-height:260px;overflow-y:auto;display:none}
+.sg-list div{padding:8px 10px;font-size:13px;cursor:pointer;border-bottom:1px solid var(--border)}
+.sg-list div:hover{background:var(--bg3)}
+.sg-list small{color:var(--text2);margin-left:6px}
+.stat{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px 16px}
+@media(max-width:700px){.stat .s .v{font-size:14px;word-break:keep-all}.stat{grid-template-columns:repeat(2,1fr)}.uf-form{grid-template-columns:1fr}}
+.stat .s{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:10px 12px}
+.stat .s .l{font-size:11px;color:var(--text2)}.stat .s .v{font-size:17px;font-weight:700;margin-top:2px}
+.bt{width:100%;border-collapse:collapse;font-size:13px}
+.bt th,.bt td{padding:8px 12px;text-align:right;border-bottom:1px solid var(--border);white-space:nowrap}
+.bt th:first-child,.bt td:first-child{text-align:left;position:sticky;left:0;background:var(--bg2)}
+.bt th{font-size:11px;color:var(--text2);font-weight:600}
+.bt tr.sub td:first-child{padding-left:26px;color:var(--text2)}
+.bt tr.bold td{font-weight:700}
+.bt tr:last-child td{border-bottom:none}
+.note{font-size:12px;color:var(--text2);line-height:1.7;padding:12px 16px}
+.note b{color:var(--text)}
+.badge{font-size:10px;padding:1px 6px;border-radius:10px;background:var(--bg3);color:var(--text2);margin-left:4px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;padding:10px 16px;font-size:12px;color:var(--text2)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.tabs{display:flex;gap:6px;padding:12px 16px 0;flex-wrap:wrap}
+.tab{background:var(--bg2);border:1px solid var(--border);color:var(--text2);border-radius:20px;padding:6px 16px;font-size:13px;cursor:pointer}
+.tab.active{border-color:var(--accent);color:var(--accent);background:rgba(56,139,253,.1)}
+.pop{padding:0 16px 14px;display:flex;gap:6px;flex-wrap:wrap}
+.qrow{position:relative}
+.qrow input{padding-right:44px}
+.qgo{position:absolute;right:4px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--text2);cursor:pointer;padding:6px 8px;border-radius:6px;display:flex;align-items:center}
+.qgo:hover,.qgo:focus-visible{color:var(--accent);background:var(--bg3);outline:none}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.btn:hover{filter:brightness(1.1)}
+.badge.b-buy{background:rgba(63,185,80,.18);color:var(--green)}
+.badge.b-sell{background:rgba(248,81,73,.18);color:var(--red)}
+.badge.b-etf{background:rgba(56,139,253,.18);color:var(--blue)}
+.filters{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;padding:12px 16px;border-top:1px solid var(--border)}
+.filters .grp{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.filters .grp>span{font-size:11px;color:var(--text2);margin-right:2px}
+.legal{background:rgba(210,153,34,.12);border:1px solid var(--yellow);border-radius:8px;padding:12px 16px;font-size:12.5px;line-height:1.7;margin:16px 0}
+.more{display:block;margin:12px auto;padding:8px 22px}
+.it{padding:12px 16px;border-bottom:1px solid var(--border)}
+.it:last-child{border-bottom:none}
+.it h3{font-size:14px;margin:4px 0}
+.it h3 a{color:var(--text)}.it h3 a:hover{color:var(--accent)}
+.meta{font-size:12px;color:var(--text2);display:flex;gap:4px 14px;flex-wrap:wrap}
+.meta b{color:var(--text);font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chips span{font-size:11px;background:var(--bg3);border-radius:4px;padding:2px 7px}
+[hidden]{display:none!important}
+.filters select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:5px 8px;font-size:12px}
+</style>
+<meta name="google-site-verification" content="IjCp7SUW7MVLd7KkVW7YMpmy7A0OZjiAnQ5DgIehxhQ" />
+</head>
+<body>
+<div class="ticker"><div class="ticker-inner" id="ticker-inner"></div></div>
+<header><a href="index.html" class="logo">💰 머니파이널</a>
+  <nav id="site-nav" data-active="subscription.html"></nav>
+<script src="nav.js"></script>
+  <div style="display:flex;gap:6px"><button class="theme-btn" onclick="toggleTheme()">🌙</button><button class="menu-btn" onclick="toggleNav()">☰</button></div></header>
+<main>
+<div class="sec-hd"><div class="sec-title">청약·특별공급 일정</div><span class="sec-more" id="asof"></span></div>
+<div class="grid4" id="kpis"><div class="loading">로딩 중...</div></div>
+<div class="card" style="overflow:visible">
+  <div class="tabs" id="tabs"><button class="tab active" data-t="분양">🏢 분양</button><button class="tab" data-t="임대">🔑 임대</button></div>
+  <div class="uf-form" style="grid-template-columns:1fr">
+    <div class="fld"><label for="q">단지명 · 주소</label><input id="q" autocomplete="off" placeholder="단지명이나 동 이름을 입력하세요"></div>
+  </div>
+  <div class="filters">
+    <div class="grp" id="st"><span>상태</span><button class="ft active" data-v="live">접수 중·예정</button><button class="ft" data-v="open">접수 중</button><button class="ft" data-v="upcoming">예정</button><button class="ft" data-v="done">마감</button></div>
+    <div class="grp"><span>지역</span><select id="rg" aria-label="지역"></select></div>
+    <div class="grp"><span>특별공급</span><select id="sp" aria-label="특별공급 유형"></select></div>
+  </div>
+</div>
+<div class="card"><div id="result"><div class="loading">로딩 중...</div></div></div>
+<button class="btn more" id="more" hidden>더 보기</button>
+<div class="note"><b>데이터 기준</b> · 한국부동산원 청약홈(APT 분양, 공공지원 민간임대)과 한국토지주택공사(LH) 공고입니다. 접수 마감 후 30일까지 보여 줍니다.
+ 청약홈의 '신청'은 특별공급 접수 건수(해당·기타 지역 합)로, 청약홈 최종 집계와 다를 수 있습니다. LH는 유형별 접수일은 제공하지만 유형별 세대수는 제공하지 않으므로 공고 원문을 확인하세요. 분양가는 주택형별 최고금액(청약홈) 또는 평균금액(LH)의 범위입니다.</div>
+</main>
+<div class="disclaimer">⚠️ 공공데이터를 가공한 참고 정보입니다. 청약 자격·일정·금액은 정정 공고로 바뀔 수 있으니 신청 전에 반드시 모집공고 원문을 확인하세요.<br>데이터 출처: 한국부동산원 청약홈 · 한국토지주택공사(공공데이터포털)</div>
+<footer>© 2026 머니파이널 · 세상의 모든 재테크<br><a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></footer>
+<script src="theme.js"></script><script src="won.js"></script><script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);  // 한국 날짜
+const week=new Date(Date.now()+9*3600e3+7*864e5).toISOString().slice(0,10);
+const TYPES=['신혼부부','생애최초','다자녀','신생아','노부모','청년','고령자','기관추천','이전기관','기타'];
+const md=d=>d?d.slice(5).replace('-','/'):'-';
+const range=p=>p?md(p[0])+(p[1]!==p[0]?' ~ '+md(p[1]):''):'';
+const man=n=>won(n*1e4).replace(/,/g,'');
+let DATA=[],TAB='분양',ST='live',LIMIT=50;
+// LH 공공분양은 청약홈에도 올라온다: 지역·발표일·세대수가 같으면 한 건으로 합친다(유형별 세대수=청약홈, 유형별 접수일=LH)
+function merge(items){
+  // 블록 번호(B-3, S1 …)와 단지명 앞 두 글자까지 같아야 같은 단지로 본다
+  const k=x=>[x.region,x.result,x.units,x.name.replace(/^\[[^\]]*\]/,'').trim().slice(0,2),(x.name.match(/[A-Z]+-?\d+/)||[''])[0].replace('-','')].join('|');
+  const ah=new Map(items.filter(x=>x.src==='청약홈'&&x.cat==='분양'&&x.result&&x.units).map(x=>[k(x),x]));
+  return items.filter(x=>{
+    const h=x.src==='LH'&&x.cat==='분양'&&ah.get(k(x));
+    if(!h)return true;
+    Object.assign(h,{special:x.special||h.special,general:x.general||h.general,special_days:x.special_days,lh_url:x.url});
+    return false;
+  });
+}
+function bounds(x){const p=[x.special,x.general].filter(Boolean);if(!p.length)return [null,x.close];return [p.map(a=>a[0]).sort()[0],p.map(a=>a[1]).sort().pop()];}
+function state(x){const [a,b]=bounds(x);if(b&&b<today)return 'done';return a&&today<a?'upcoming':'open';}
+const spOpen=x=>x.special&&x.special[0]<=today&&today<=x.special[1];
+function badge(x){
+  if(spOpen(x))return '<span class="badge b-buy">특공 접수 중</span>';
+  const s=state(x);
+  if(s==='done')return '<span class="badge">마감</span>';
+  if(s==='upcoming')return '<span class="badge b-etf">접수 예정</span>';
+  return x.general||x.special?'<span class="badge b-buy">접수 중</span>':'<span class="badge b-etf">공고 중</span>';
+}
+function chips(x){
+  const n=x.special_units||{},d=x.special_days||{},ap=x.applicants||{};
+  return TYPES.filter(t=>n[t]||d[t]).map(t=>`<span>${t}${n[t]?' '+n[t]+'세대':''}${d[t]?' '+range(d[t]):''}${n[t]&&ap[t]!=null&&(ap[t]||!['기관추천','이전기관'].includes(t))?' · 신청 '+ap[t]:''}</span>`).join('');
+}
+function card(x){
+  const price=x.price?(x.price[0]===x.price[1]?man(x.price[1]):man(x.price[0])+' ~ '+man(x.price[1])):'';
+  const meta=[x.special?'특공 <b>'+range(x.special)+'</b>':'',x.general?'접수 <b>'+range(x.general)+'</b>':(x.close?'공고 마감 <b>'+md(x.close)+'</b>':''),
+    x.result?'발표 '+md(x.result):'',x.units?x.units+'세대':'',price?'분양가 '+price:'',x.move_in?'입주 '+x.move_in.slice(0,4)+'.'+x.move_in.slice(4,6):'']
+    .filter(Boolean).map(m=>`<span>${m}</span>`).join('');
+  const url=/^https:\/\//.test(x.url)?x.url:'';
+  const c=chips(x);
+  return `<div class="it">${badge(x)} <span class="badge">${esc(x.src)}</span> <span class="meta" style="display:inline">${esc(x.region)} · ${esc(x.kind)}</span>
+<h3>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>`:esc(x.name)}</h3>${x.lh_url&&/^https:\/\//.test(x.lh_url)?`<div class="meta"><a href="${esc(x.lh_url)}" target="_blank" rel="noopener" style="color:var(--accent)">LH 공고 ↗</a></div>`:''}
+<div class="meta">${meta}</div>${c?`<div class="chips">${c}</div>`:''}</div>`;
+}
+function render(){
+  const q=$('q').value.trim().toLowerCase(),rg=$('rg').value,sp=$('sp').value;
+  const rows=DATA.filter(x=>x.cat===TAB&&(ST==='live'?state(x)!=='done':state(x)===ST)&&(!rg||x.region===rg)
+    &&(!sp||(x.special_units||{})[sp]||(x.special_days||{})[sp])&&(!q||(x.name+' '+x.addr).toLowerCase().includes(q)));
+  const next=x=>{const [a,b]=bounds(x);return spOpen(x)?'0':(a&&a>today?a:b)||'9999';};
+  rows.sort(ST==='done'?(a,b)=>String(bounds(b)[1]).localeCompare(String(bounds(a)[1])):(a,b)=>next(a).localeCompare(next(b)));
+  $('result').innerHTML=rows.length?`<div class="note"><b>${rows.length}건</b> · ${ST==='done'?'최근 마감 순':'일정이 가까운 순'}</div>`+rows.slice(0,LIMIT).map(card).join(''):'<div class="empty">조건에 맞는 공고가 없습니다</div>';
+  $('more').hidden=rows.length<=LIMIT;
+}
+function kpis(){
+  const n=f=>DATA.filter(f).length+'건';
+  $('kpis').innerHTML=[
+    ['특공 접수 중',n(spOpen),'오늘 기준'],
+    ['특공 7일 내 시작',n(x=>x.special&&x.special[0]>today&&x.special[0]<=week),'분양 공고'],
+    ['분양 접수 중·예정',n(x=>x.cat==='분양'&&state(x)!=='done'),'청약홈 + LH'],
+    ['임대 접수 중·예정',n(x=>x.cat==='임대'&&state(x)!=='done'),'청약홈 + LH']
+  ].map(a=>`<div class="kpi"><div class="kpi-label">${a[0]}</div><div class="kpi-value">${a[1]}</div><div class="kpi-sub">${a[2]}</div></div>`).join('');
+}
+function options(id,first,list){$(id).innerHTML=`<option value="">${first}</option>`+list.map(v=>`<option>${esc(v)}</option>`).join('');}
+async function init(){
+  try{const r=await fetch('data/subscription/kr.json',{cache:'no-cache'});if(!r.ok)throw 0;const j=await r.json();DATA=merge(j.items);$('asof').textContent=j.updated_at+' 갱신'+((j.stale||[]).length?' · '+j.stale.join(', ')+'은(는) 이전 데이터':'');}
+  catch(e){$('kpis').innerHTML='';$('result').innerHTML='<div class="empty">데이터를 준비 중입니다</div>';return;}
+  options('rg','전체 지역',[...new Set(DATA.map(x=>x.region).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ko')));
+  options('sp','전체 유형',TYPES.filter(t=>t!=='기타'));
+  const again=()=>{LIMIT=50;render();};
+  $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;TAB=b.dataset.t;document.querySelectorAll('#tabs .tab').forEach(x=>x.classList.toggle('active',x===b));again();});
+  $('st').addEventListener('click',e=>{const b=e.target.closest('.ft');if(!b)return;ST=b.dataset.v;document.querySelectorAll('#st .ft').forEach(x=>x.classList.toggle('active',x===b));again();});
+  ['q','rg','sp'].forEach(id=>$(id).addEventListener('input',again));
+  $('more').addEventListener('click',()=>{LIMIT+=50;render();});
+  kpis();render();
+}
+init();
+</script><script src="ticker.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5ec3e89757844a3582c90d3524a2cead"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

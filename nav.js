@@ -23,6 +23,7 @@
     ['congress.html', '의원거래'],
     ['bond.html', '채권'],
     ['ipo.html', 'IPO'],
+    ['subscription.html', '청약'],
     ['sim.html', '시뮬레이터'],
     ['macro.html', '경제지표'],
     ['fortune.html', '운세'],
