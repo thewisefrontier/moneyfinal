@@ -200,7 +200,14 @@ def latest(rows):
     return [n for n in rows if fixed.get(base(n), n) is n]
 
 
-def lh():
+def keep_old(it, prev):
+    """상세 조회가 끝내 실패하면 지난번에 받은 값을 유지한다"""
+    for k in ('special', 'special_days', 'general', 'result', 'addr', 'move_in', 'units', 'price'):
+        if not it.get(k) and prev.get(k):
+            it[k] = prev[k]
+
+
+def lh(prev):
     out, jobs = [], []
     for tp in ('05', '39', '06', '13'):
         rows = lh_sets('lhLeaseNoticeInfo1/lhLeaseNoticeInfo1', {
@@ -221,13 +228,19 @@ def lh():
     def one(job):
         try:
             lh_detail(*job)
-            return 0
-        except RuntimeError as e:  # 상세 실패는 목록 정보만이라도 남긴다
-            print(f'    상세 실패 {job[1]["id"]}: {e}', flush=True)
-            return 1
-    fails = sum(POOL.map(one, jobs))
-    if fails:
-        print(f'  LH 상세 실패 {fails}건', flush=True)
+        except RuntimeError as e:
+            return job, str(e)
+
+    failed = [f for f in POOL.map(one, jobs) if f]
+    left = 0
+    for job, _ in failed:  # GitHub 러너 -> apis.data.go.kr 연결이 간헐적으로 끊겨, 실패분은 한 건씩 다시 받는다
+        again = one(job)
+        if again:
+            left += 1
+            keep_old(job[1], prev.get(job[1]['id'], {}))
+            print(f'    상세 실패 {job[1]["id"]}: {again[1]}', flush=True)
+    if failed:
+        print(f'  LH 상세: 1차 실패 {len(failed)}건, 재시도 후 {left}건(지난 값 유지)', flush=True)
     return out
 
 
@@ -242,7 +255,7 @@ def main():
         old = []
     items, errors, stale = [], [], []
     # 한 출처가 실패하면 그 출처만 이전 데이터를 유지한다(빈 목록으로 덮어쓰지 않는다)
-    for src, cat, fn in (('청약홈', '분양', lambda: home(False)), ('청약홈', '임대', lambda: home(True)), ('LH', None, lh)):
+    for src, cat, fn in (('청약홈', '분양', lambda: home(False)), ('청약홈', '임대', lambda: home(True)), ('LH', None, lambda: lh({x['id']: x for x in old}))):
         prev = [x for x in old if x['src'] == src and cat in (None, x['cat'])]
         try:
             got = fn()
@@ -272,6 +285,9 @@ def selftest():
     assert https('http://a.kr') == 'https://a.kr' and https('javascript:alert(1)') == ''
     a, b = {'PAN_NM': 'A 모집', 'PAN_NT_ST_DT': '2026.01.01'}, {'PAN_NM': '[정정공고]A 모집', 'PAN_NT_ST_DT': '2026.01.02'}
     assert latest([a, b]) == [b] and latest([a, dict(a)]) == [a, a]
+    x = {'units': 0, 'general': None, 'addr': 'new'}
+    keep_old(x, {'units': 5, 'general': ['a', 'a'], 'addr': 'old'})
+    assert x == {'units': 5, 'general': ['a', 'a'], 'addr': 'new'}
     print('selftest ok')
 
 
