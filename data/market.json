@@ -2,6 +2,21 @@
   "updated_at": "2027-01-01",
   "indicators": [
     {
+      "id": 50084,
+      "indicator_code": "HOUSEHOLD_CREDIT",
+      "indicator_name": "가계신용 잔액",
+      "category": "가계부채",
+      "value": 2030536.8,
+      "prev_value": 2020786.6,
+      "unit": "십억원",
+      "signal": "green",
+      "source": "한국은행 ECOS",
+      "reference_date": "2027-01-01",
+      "summary_text": null,
+      "fetched_at": "2027-01-01T13:26:08.420304+09:00",
+      "created_at": "2027-01-01 04:26:08"
+    },
+    {
       "id": 50083,
       "indicator_code": "BOND_CORPAA3Y",
       "indicator_name": "회사채(AA-, 3년)",
@@ -54422,21 +54437,6 @@
       "created_at": "2026-10-04 04:56:20"
     },
     {
-      "id": 24327,
-      "indicator_code": "HOUSEHOLD_CREDIT",
-      "indicator_name": "가계신용 잔액",
-      "category": "가계부채",
-      "value": 2019785.3,
-      "prev_value": 1993923.9,
-      "unit": "십억원",
-      "signal": "green",
-      "source": "한국은행 ECOS",
-      "reference_date": "2026-10-01",
-      "summary_text": null,
-      "fetched_at": "2026-10-01T11:52:13.593384+09:00",
-      "created_at": "2026-10-01 02:52:13"
-    },
-    {
       "id": 24241,
       "indicator_code": "KOFIA_FRNDRV_Tin",
       "indicator_name": "해외파생 Tin 거래대금 (영국)",
@@ -82023,6 +82023,23 @@
     }
   ],
   "by_category": {
+    "가계부채": [
+      {
+        "id": 50084,
+        "indicator_code": "HOUSEHOLD_CREDIT",
+        "indicator_name": "가계신용 잔액",
+        "category": "가계부채",
+        "value": 2030536.8,
+        "prev_value": 2020786.6,
+        "unit": "십억원",
+        "signal": "green",
+        "source": "한국은행 ECOS",
+        "reference_date": "2027-01-01",
+        "summary_text": null,
+        "fetched_at": "2027-01-01T13:26:08.420304+09:00",
+        "created_at": "2027-01-01 04:26:08"
+      }
+    ],
     "채권금리": [
       {
         "id": 50083,
@@ -164072,23 +164089,6 @@
         "summary_text": null,
         "fetched_at": "2026-12-02T00:47:01.621594+09:00",
         "created_at": "2026-12-01 15:47:01"
-      }
-    ],
-    "가계부채": [
-      {
-        "id": 24327,
-        "indicator_code": "HOUSEHOLD_CREDIT",
-        "indicator_name": "가계신용 잔액",
-        "category": "가계부채",
-        "value": 2019785.3,
-        "prev_value": 1993923.9,
-        "unit": "십억원",
-        "signal": "green",
-        "source": "한국은행 ECOS",
-        "reference_date": "2026-10-01",
-        "summary_text": null,
-        "fetched_at": "2026-10-01T11:52:13.593384+09:00",
-        "created_at": "2026-10-01 02:52:13"
       }
     ]
   }
